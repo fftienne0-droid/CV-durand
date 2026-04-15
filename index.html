@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body id="body">
+    <div id="header">
+      <h1>Quentin Durand</h1>
+      <p>DIRECTEUR DES RESSOURCES HUMAINES</p>
+    </div>
+
+    <div id="container">
+      <div>
+        <!-- gauche -->
+        <div id="left">
+          <h3>COORDONNÉES</h3>
+          <p>114 rue de la République, 69001, Lyon</p>
+          <p>0612345678</p>
+          <p>durand.quentin@email.com</p>
+
+          <h3 id="competence">COMPÉTENCES</h3>
+          <ul>
+            <li class="navigation">Orientation des nouveaux employés</li>
+            <li class="navigation">Administration des avantages sociaux</li>
+            <li class="navigation">Conformité réglementaire</li>
+            <li class="navigation">Résolution de litiges</li>
+            <li class="navigation">Embauche et formation</li>
+            <li class="navigation">Affectation des ressources</li>
+            <li class="navigation">Gestion de programmes</li>
+            <li class="navigation">Excellentes aptitudes de communication</li>
+          </ul>
+
+
+          <hr id="white1">
+          <h3>FORMATION</h3>
+          <hr id="white2">
+          <p>
+            <strong>2009</strong><br />
+            Master en gestion des ressources humaines<br />
+            IDRAC, Lyon
+          </p>
+
+          <h3>INFORMATIONS SUPPLÉMENTAIRES</h3>
+          <p>Yoga, cuisine</p>
+        </div>
+      </div>
+      <div class="section">
+        <!-- DROITE -->
+        <div class="right">
+          <div class="section">
+            <p>
+              Professionnel des ressources humaines dynamique, doté d'une
+              expertise en conseil et aide sur les sujets et les besoins de
+              ressources humaines. Spécialisation sur l'assistance au
+              recrutement ainsi qu'au développement, à l'interaction avec du
+              personnel talentueux et sa rétention.
+            </p>
+          </div>
+        </div>
+        <hr id="brown">
+        <h3>PARCOURS PROFESSIONNEL</h3>
+
+        <p>
+          <strong>Mars 2017 - Actuel</strong><br />
+          Directeur des ressources humaines - Groupe ATS Lyon
+        </p>
+        <ul>
+          <li>Assistance à la direction pour optimiser les stratégies RH</li>
+          <li>Intégration du personnel avec suivi sur 2 ans</li>
+          <li>Conseils aux dirigeants sur les politiques RH</li>
+          <li>Amélioration de la productivité de l'équipe</li>
+        </ul>
+
+        <p>
+          <strong>Juin 2013 - Mars 2017</strong><br />
+          Directeur RH - Boulex Lyon
+        </p>
+        <ul>
+          <li>Gestion des dossiers employés</li>
+          <li>Encadrement du personnel</li>
+          <li>Création de fichiers RH complets</li>
+        </ul>
+
+        <p>
+          <strong>Octobre 2009 - Juin 2013</strong><br />
+          Chargé RH - Thermoflex Lyon
+        </p>
+        <ul>
+          <li>Mise en place de programmes d'accueil</li>
+          <li>Création de rapports RH</li>
+          <li>Amélioration des performances des employés</li>
+        </ul>
+      </div>
+    </div>
+
+    <script>
+      let container = document.getElementById("container");
+      container.style.display = "flex";
+      container.style.width = "800px";
+      container.style.margin = "20px auto";
+      
+
+      // BODY
+      let body = document.getElementById("body");
+      body.style.margin = "0px";
+      body.style.padding = "0px";
+      body.style.boxSizing = "borderBox";
+      body.style.fontFamily = "Arial, sans-serif";
+      body.style.background = "#ddd";
+     
+
+      // CONTENU PRINCIPAL (BLANC)
+      container.style.background = "#fff";
+      container.style.border = "2px solid #444";
+      container.style.gap="0px";
+
+      // GAUCHE
+      let left = document.getElementById("left");
+      left.style.width = "35%";
+      left.style.background = "#e6c27a";
+      left.style.padding = "120px";
+
+      // DROITE
+      let right = document.querySelector(".right");
+      right.style.width = "65%";
+      right.style.padding = "20px";
+
+      // HEADER
+      let header = document.getElementById("header");
+      header.style.background = "#444";
+      header.style.color = "#fff";
+      header.style.textAlign = "center";
+      header.style.padding = "20px";
+      header.style.width = "51%";
+      header.style.marginLeft = "350px";
+       header.style.paddingBottom="40px";
+      // COMPETENCE
+      let competence = document.getElementById("competence");
+      competence.style.marginTop = "20px";
+      competence.style.fontSize = "14px";
+      competence.style.borderBottom = "2px solid #fff";
+      competence.style.paddingBottom = "5px";
+
+      // LISTE (navigation)
+      let white1= document.getElementById("white1");
+      white1.style.border="2px solid white";
+
+      let white2= document.getElementById("white2");
+      white1.style.border="2px solid white";
+     let brown= document.getElementById("brown");
+      brown.style.border="2px solid #494949";
+
+      
+    </script>
+  </body>
+</html>
